@@ -3,7 +3,7 @@ import Link from 'next/link'
 
 const Navbar = () => {
   return (
-   <nav className='flex justify-between px-5 bg-slate-900 text-white py-4'>
+   <nav className='flex justify-between px-5 bg-slate-900 text-white py-5'>
     <div className='logo font-bold'>Facebook Website</div>
     <ul className='flex gap-6'>
         <Link href='/'><li>Home</li></Link>
