@@ -6,7 +6,7 @@ const contact = () => {
   return (
     <div>
         <Script>{` alert ("Wlcome to my new  contact page ");`}</Script>
-      Contact
+      Contact Page
     </div>
   )
 }
